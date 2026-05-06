@@ -9,28 +9,54 @@
     body {
         display: grid;
         grid-template-columns: 300px 200px;
-        grid-template-rows: repeat(5, 125px);
+        grid-template-rows: 12px repeat(5, 125px);
+        grid-gap: 5px;
     }
     div {
+
+        font-size: 12px;
+    }
+    .border {
         border: solid;
-        font-size: 13px;
+    }
+    h1 {
+        margin: 0;
+    }
+    h2 {
+        margin: 0;
     }
     .big {
-        grid-row: 1/4;
+        grid-row: 2/5;
         text-align: center;
+        border: solid;
     }
     .medium {
-        grid-row: 4/6;
+        grid-row: 5/7;
+        border: solid;
+    }
+    .bigger {
+        font-size: 45px;
+    }
+    .ad {
+        text-align: center;
+        font-size: 10px;
+    }
+    .bigtoptext {
+        font-size: 15px;
+    }
+    .smalltoptext {
+        font-size: 10px;
     }
 </style>
 <body>
-    <div class="big"><h1>BAMSE OCH <span class="">GOLEM</span></h1>GOLEM HAR VAKNAT OCH PRAG RISKERAR ATT FÖRSTÖRAS! DET BLIR ETT SPÄNNANDE (OCH LITE LÄSKIGT) ÄVENTYR MED BAMSE I TJECKIEN</div>
+    <div class="bigtoptext"><b>I NÄSTA NUMMER:</b></div>
+    <div class="big"><h1>BAMSE OCH <span class="bigger">GOLEM</span></h1>GOLEM HAR VAKNAT OCH PRAG <br> RISKERAR ATT FÖRSTÖRAS! <br> DET BLIR ETT SPÄNNANDE <br> (OCH LITE LÄSKIGT) ÄVENTYR <br> MED BAMSE I TJECKIEN</div>
     <div class="medium">OCH SÅ FÅR DU LÄSA OM PELLEFANT!</div>
-    <div>--- OM JAG INTE KAN FÅ TAG I DEN DÄR GRENEN---</div>
-    <div>--- OCH ORKAR ATT HÅLLA EMOT</div>
-    <div>JODÅ, BAMSE ORKAR---</div>
-    <div>---MEN GRENEN BRISTER!</div>
-    <div>HUR SKA DETTA GÅ??? SVARET FÅR DU I NÄSTA NUMMER! BAMSES ÄVENTYR NUMMER 68 FINNS I AFFÄREN DEN 21 APR.
-    </div>
+    <div class="smalltoptext">BAMSE GALLER FRÅN EN HÖG HÖJD...</div>
+    <div class="border">--- OM JAG INTE KAN FÅ TAG I DEN DÄR GRENEN---</div>
+    <div>--- OCH ORKAR ATT HÅLLA <br> EMOT</div>
+    <div>JODÅ, <b>BAMSE</b> ORKAR---</div>
+    <div class="border"><b>---MEN GRENEN<br>BRISTER!</b></div>
+    <div class="ad">HUR SKA DETTA GÅ??? <br> SVARET FÅR DU I NÄSTA NUMMER! <h1>BAMSES <br> ÄVENTYR</h1><h2>NUMMER 68 FINNS I AFFÄREN DEN 21 APR.</h2></div>
 </body>
 </html>
